@@ -19,13 +19,22 @@ header {
     border-top: 2px solid #e50914;
     border-bottom: 2px solid #e50914;
     background-color: #141414;
+    height: 60px;
 }
 
 .logo {
-    font-size: 24px;
-    font-weight: bold;
+    height: 75px;
+    width: auto;
+    display: block;
+    object-fit: contain; /*obbliga a mantenere le proporzioni dell'immagine*/
 }
 
+.logo-link {
+    display: flex;
+    align-items: center;
+    height: 100%;          /* Gli dice di stare alto quanto tutto l'header */
+    text-decoration: none; /* Toglie linee o sottolineature brutte */
+}
 nav a {
     color: white;
     text-decoration: none;
@@ -393,5 +402,6 @@ footer {
     footer {
         padding: 15px 20px;
         justify-content: center;
+        height: 70px;
     }
 }
