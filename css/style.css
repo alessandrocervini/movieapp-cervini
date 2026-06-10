@@ -19,7 +19,7 @@ header {
     border-top: 2px solid #e50914;
     border-bottom: 2px solid #e50914;
     background-color: #141414;
-    height: 60px;
+    height: auto;
 }
 
 .logo {
